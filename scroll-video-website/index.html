@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll Video Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hidden video element to read frames from -->
+    <video id="scroll-video" src="scroll_video.mp4" muted playsinline preload="auto" style="display: none;"></video>
+    
+    <!-- The canvas where we draw the video -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Overlay Content -->
+    <div class="content-container">
+        <section class="step">
+            <div class="text-block">
+                <h1>Experience the Future</h1>
+                <p>Scroll down to explore.</p>
+            </div>
+        </section>
+        <section class="step">
+            <div class="text-block">
+                <h2>Incredible Detail</h2>
+                <p>Every angle, meticulously crafted.</p>
+            </div>
+        </section>
+        <section class="step">
+            <div class="text-block">
+                <h2>Unmatched Performance</h2>
+                <p>Smooth, responsive, and powerful.</p>
+            </div>
+        </section>
+        <section class="step">
+            <div class="text-block">
+                <h2>Available Now</h2>
+                <p>Discover more today.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- GSAP for smooth scroll animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <script src="main.js"></script>
+</body>
+</html>
